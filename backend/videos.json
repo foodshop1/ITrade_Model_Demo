@@ -1,0 +1,128 @@
+[
+  {
+    "id": "intro-saving-investing",
+    "title": "Saving and Investing | Khan Academy",
+    "level": "beginner",
+    "duration_minutes": 8,
+    "prerequisites": [],
+    "outcomes": ["saving vs investing", "financial goals", "compound growth"],
+    "url": "https://www.youtube.com/watch?v=jhvCc5tKAno"
+  },
+  {
+    "id": "investing-basics-nerdwallet",
+    "title": "Investing For Beginners (Full Guide) | NerdWallet",
+    "level": "beginner",
+    "duration_minutes": 9,
+    "prerequisites": [],
+    "outcomes": ["investment types", "ETFs", "stocks", "robo-advisors", "getting started"],
+    "url": "https://www.youtube.com/watch?v=A9HWjQB_sVs"
+  },
+  {
+    "id": "stock-market-step-by-step",
+    "title": "Stock Market for Beginners | Step by Step Guide",
+    "level": "beginner",
+    "duration_minutes": 18,
+    "prerequisites": ["intro-saving-investing"],
+    "outcomes": ["what are stocks", "why invest", "brokerage accounts", "first trade"],
+    "url": "https://www.youtube.com/watch?v=bJHr6_skXWc"
+  },
+  {
+    "id": "investing-45-min",
+    "title": "Investing for Beginners (Start in 45 Minutes)",
+    "level": "beginner",
+    "duration_minutes": 45,
+    "prerequisites": ["intro-saving-investing"],
+    "outcomes": ["risk", "asset types", "how stocks work", "ETFs", "brokerage", "allocation", "strategies"],
+    "url": "https://www.youtube.com/watch?v=Gk1z88NWvIk"
+  },
+  {
+    "id": "etfs-explained",
+    "title": "Investing Basics: ETFs | Fidelity",
+    "level": "beginner",
+    "duration_minutes": 4,
+    "prerequisites": ["intro-saving-investing", "stock-market-step-by-step"],
+    "outcomes": ["what are ETFs", "index funds", "diversification", "low cost"],
+    "url": "https://www.youtube.com/watch?v=Tv4pkivGvdU"
+  },
+  {
+    "id": "buy-stocks-etfs-fidelity",
+    "title": "How To Buy Stocks, ETFs, And Mutual Funds | Fidelity",
+    "level": "beginner",
+    "duration_minutes": 5,
+    "prerequisites": ["etfs-explained"],
+    "outcomes": ["placing orders", "research tools", "diversified portfolio", "first purchase"],
+    "url": "https://www.youtube.com/watch?v=rLBdIOikjz8"
+  },
+  {
+    "id": "diversification-fidelity",
+    "title": "What Is Diversification? | Fidelity Investments",
+    "level": "beginner",
+    "duration_minutes": 5,
+    "prerequisites": ["etfs-explained"],
+    "outcomes": ["spreading risk", "asset classes", "rebalancing", "volatility"],
+    "url": "https://www.youtube.com/watch?v=MZchH0Ddzn8"
+  },
+  {
+    "id": "roth-ira-explained",
+    "title": "Roth IRA Explained Simply for Beginners",
+    "level": "beginner",
+    "duration_minutes": 12,
+    "prerequisites": ["investing-basics-nerdwallet", "stock-market-step-by-step"],
+    "outcomes": ["Roth IRA basics", "contribution limits", "tax-free growth", "when to use"],
+    "url": "https://www.youtube.com/watch?v=CuOzEX_Nck8"
+  },
+  {
+    "id": "humphrey-yang-ultimate-guide",
+    "title": "Stock Market for Beginners 2025 – Ultimate Investing Guide | Humphrey Yang",
+    "level": "beginner",
+    "duration_minutes": 52,
+    "prerequisites": ["intro-saving-investing", "stock-market-step-by-step"],
+    "outcomes": ["terminology", "portfolio", "Roth IRA vs brokerage", "research", "taxes", "M1/Fidelity demo"],
+    "url": "https://www.youtube.com/watch?v=bb6_M_srMBk"
+  },
+  {
+    "id": "feroldi-full-course",
+    "title": "How to Invest in Stocks For Beginners (Full Course) | Brian Feroldi",
+    "level": "intermediate",
+    "duration_minutes": 100,
+    "prerequisites": ["investing-45-min", "diversification-fidelity"],
+    "outcomes": ["why invest", "stocks vs bonds", "401k IRA Roth", "active vs passive", "risk", "mistakes", "when to sell"],
+    "url": "https://www.youtube.com/watch?v=KQ7H2X0gEw4"
+  },
+  {
+    "id": "dividend-investing-beginners",
+    "title": "How to Start Dividend Investing for Beginners!",
+    "level": "intermediate",
+    "duration_minutes": 18,
+    "prerequisites": ["buy-stocks-etfs-fidelity", "diversification-fidelity"],
+    "outcomes": ["dividend basics", "income investing", "DRIP", "quality dividend stocks"],
+    "url": "https://www.youtube.com/watch?v=Q5gCX0V2Juo"
+  },
+  {
+    "id": "pick-dividend-stocks",
+    "title": "How To Pick The Best Dividend Stocks For Beginners",
+    "level": "intermediate",
+    "duration_minutes": 14,
+    "prerequisites": ["dividend-investing-beginners"],
+    "outcomes": ["screening dividend stocks", "payout ratio", "dividend growth", "sustainability"],
+    "url": "https://www.youtube.com/watch?v=3QDMZmFYS4M"
+  },
+  {
+    "id": "how-i-pick-stocks",
+    "title": "How I Pick My Stocks: Investing for Beginners",
+    "level": "intermediate",
+    "duration_minutes": 22,
+    "prerequisites": ["buy-stocks-etfs-fidelity", "diversification-fidelity"],
+    "outcomes": ["research process", "qualitative vs quantitative", "screening", "homework before buying"],
+    "url": "https://www.youtube.com/watch?v=2I_GZebHd8Y"
+  },
+  {
+    "id": "capital-gains-tax",
+    "title": "How To Calculate Capital Gains Tax?",
+    "level": "intermediate",
+    "duration_minutes": 4,
+    "prerequisites": ["roth-ira-explained", "humphrey-yang-ultimate-guide"],
+    "outcomes": ["short vs long term", "basis", "tax rates", "reporting"],
+    "url": "https://www.youtube.com/watch?v=LQwReYiCGtY"
+  }
+]
